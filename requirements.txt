@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+tensorflow
+keras
+matplotlib
+seaborn
+tensorflow>=2.11

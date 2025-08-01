@@ -1,0 +1,22 @@
+# Ignore virtual environments
+venv/
+venv310/
+__pycache__/
+*.pyc
+
+# Ignore large or temporary files
+*.pkl
+*.h5
+*.csv
+*.xlsx
+*.png
+
+# OS or IDE specific
+.DS_Store
+.idea/
+*.log
+
+# Ignore model outputs
+/models/*.h5
+/models/*.pkl
+/bulk_predictions.*
